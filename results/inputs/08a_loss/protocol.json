@@ -1,0 +1,17 @@
+{
+  "code": "e466c7fee10efe335c3eff8cf6c0cd267cd8b98c5df2770691bc635fd10364f6",
+  "asset": "496a618a0927453bf7cf16b1ebaf53c9815f2d1adc3d8a471987cb96d5d17192",
+  "prune": "1c21a958237d84700738c742c8ebaace9fdf9990f9a277d75968d98143ac0e7c",
+  "data": "3a3d65f3bae261af2f0462664edb15612600fa38f75413246a7dea02c90fb3a9",
+  "splits": "664b24cc50b9bd676b065d9e49ea3909c8b8b3ca180ff2a0431b7f83b15f2c90",
+  "wheels": "925bf54265c984ed5ae35c1561b6268b62c4d10583b9eece0cfc06d963ed930a",
+  "gpu": "Tesla T4",
+  "context": 512,
+  "stride": 256,
+  "wiki_tokens": 299078,
+  "articles": 62,
+  "text_join": "two newlines between all raw rows; continuous context; no special tokens; skip first corpus token",
+  "c4_targets": 130816,
+  "adapter_mode": "unmerged",
+  "model_dtype": "float16"
+}

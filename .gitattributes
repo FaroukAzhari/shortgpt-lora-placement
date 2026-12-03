@@ -1,0 +1,5 @@
+* text=auto
+/results/inputs/** -text
+*.pdf binary
+*.png binary
+*.npy binary

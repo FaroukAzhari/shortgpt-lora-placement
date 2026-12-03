@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+build/
+qwen3b_assets/
+*.safetensors
+*.pt
+*.bin
+.DS_Store

@@ -1,0 +1,528 @@
+{
+  "identity": {
+    "code": "e466c7fee10efe335c3eff8cf6c0cd267cd8b98c5df2770691bc635fd10364f6",
+    "asset": "496a618a0927453bf7cf16b1ebaf53c9815f2d1adc3d8a471987cb96d5d17192",
+    "prune": "1c21a958237d84700738c742c8ebaace9fdf9990f9a277d75968d98143ac0e7c",
+    "data": "3a3d65f3bae261af2f0462664edb15612600fa38f75413246a7dea02c90fb3a9",
+    "splits": "664b24cc50b9bd676b065d9e49ea3909c8b8b3ca180ff2a0431b7f83b15f2c90",
+    "wheels": "925bf54265c984ed5ae35c1561b6268b62c4d10583b9eece0cfc06d963ed930a",
+    "gpu": "Tesla T4",
+    "arm": "A3_spaced",
+    "seed": 55,
+    "adapter": "0af9ff08205971d56668aa1603bc70da33129e8ca135ce33f3037fbf64dd8558",
+    "adapter_config": "c99844c874abc7041fe19177c6254649a0e2e89a6882f18ff4da4217fc37e37d"
+  },
+  "arm": "A3_spaced",
+  "seed": 55,
+  "wikitext": {
+    "scored_tokens": 299077,
+    "nll_sum": 701718.2319017092,
+    "nll": 2.346279492912224,
+    "ppl": 10.44663056986505
+  },
+  "reserved_c4": {
+    "scored_tokens": 130816,
+    "nll_sum": 368155.1329173106,
+    "nll": 2.8142974324036096,
+    "ppl": 16.68145181486857
+  },
+  "articles": [
+    {
+      "article": 0,
+      "title": "= Robert Boulter =",
+      "scored_tokens": 1388,
+      "nll_sum": 3414.3532014312696,
+      "nll": 2.4599086465643154,
+      "ppl": 11.70374231407211
+    },
+    {
+      "article": 1,
+      "title": "= Du Fu =",
+      "scored_tokens": 5464,
+      "nll_sum": 14336.562348536863,
+      "nll": 2.623821806101183,
+      "ppl": 13.788319298570283
+    },
+    {
+      "article": 2,
+      "title": "= Kiss You ( One Direction song ) =",
+      "scored_tokens": 3016,
+      "nll_sum": 7018.645840290758,
+      "nll": 2.3271372149505165,
+      "ppl": 10.248560072153074
+    },
+    {
+      "article": 3,
+      "title": "= Ise @-@ class battleship =",
+      "scored_tokens": 9484,
+      "nll_sum": 20037.38384378411,
+      "nll": 2.112756626295246,
+      "ppl": 8.271009971403487
+    },
+    {
+      "article": 4,
+      "title": "= Dick Rifenburg =",
+      "scored_tokens": 2564,
+      "nll_sum": 5880.693104865866,
+      "nll": 2.293562053379823,
+      "ppl": 9.910175458479094
+    },
+    {
+      "article": 5,
+      "title": "= 1933 Treasure Coast hurricane =",
+      "scored_tokens": 2977,
+      "nll_sum": 6988.992252875614,
+      "nll": 2.3476628326757187,
+      "ppl": 10.461091809424621
+    },
+    {
+      "article": 6,
+      "title": "= Second Battle of Naktong Bulge =",
+      "scored_tokens": 12446,
+      "nll_sum": 30374.518031593547,
+      "nll": 2.440504421628921,
+      "ppl": 11.478829452547451
+    },
+    {
+      "article": 7,
+      "title": "= Hed PE =",
+      "scored_tokens": 2975,
+      "nll_sum": 6786.813234762221,
+      "nll": 2.28128175958394,
+      "ppl": 9.789219797866773
+    },
+    {
+      "article": 8,
+      "title": "= Ironclad warship =",
+      "scored_tokens": 13392,
+      "nll_sum": 32000.06218232143,
+      "nll": 2.389490903697837,
+      "ppl": 10.90793933766639
+    },
+    {
+      "article": 9,
+      "title": "= Little Gidding ( poem ) =",
+      "scored_tokens": 1989,
+      "nll_sum": 5435.622949212688,
+      "nll": 2.732842106190391,
+      "ppl": 15.37652669794739
+    },
+    {
+      "article": 10,
+      "title": "= The Portage to San Cristobal of A.H. =",
+      "scored_tokens": 3473,
+      "nll_sum": 9604.710236594135,
+      "nll": 2.7655370678359157,
+      "ppl": 15.887570402757941
+    },
+    {
+      "article": 11,
+      "title": "= Temnospondyli =",
+      "scored_tokens": 10981,
+      "nll_sum": 22481.95646363389,
+      "nll": 2.047350556746552,
+      "ppl": 7.747347732648755
+    },
+    {
+      "article": 12,
+      "title": "= Osbert de Bayeux =",
+      "scored_tokens": 1207,
+      "nll_sum": 2617.3368684138186,
+      "nll": 2.1684646797131886,
+      "ppl": 8.74484758684493
+    },
+    {
+      "article": 13,
+      "title": "= Dvorak technique =",
+      "scored_tokens": 2725,
+      "nll_sum": 6623.862540365179,
+      "nll": 2.430775244170708,
+      "ppl": 11.36769140136605
+    },
+    {
+      "article": 14,
+      "title": "= New York State Route 31B =",
+      "scored_tokens": 644,
+      "nll_sum": 1166.4681734299375,
+      "nll": 1.8112859835868593,
+      "ppl": 6.118310422091157
+    },
+    {
+      "article": 15,
+      "title": "= Ben Amos =",
+      "scored_tokens": 2250,
+      "nll_sum": 3724.054771595882,
+      "nll": 1.6551354540426142,
+      "ppl": 5.233788812018764
+    },
+    {
+      "article": 16,
+      "title": "= Clayton Kershaw =",
+      "scored_tokens": 8687,
+      "nll_sum": 16470.37741861507,
+      "nll": 1.8959799031443616,
+      "ppl": 6.659070452698415
+    },
+    {
+      "article": 17,
+      "title": "= Josepha Petrick Kemarre =",
+      "scored_tokens": 1311,
+      "nll_sum": 3220.587682768608,
+      "nll": 2.456588621486352,
+      "ppl": 11.664950027398206
+    },
+    {
+      "article": 18,
+      "title": "= Head VI =",
+      "scored_tokens": 4542,
+      "nll_sum": 13317.205335222665,
+      "nll": 2.932013504012035,
+      "ppl": 18.76537664407096
+    },
+    {
+      "article": 19,
+      "title": "= Imagism =",
+      "scored_tokens": 4353,
+      "nll_sum": 11165.836461772087,
+      "nll": 2.5650899291918416,
+      "ppl": 13.001827560942656
+    },
+    {
+      "article": 20,
+      "title": "= Operation Eastern Exit =",
+      "scored_tokens": 5199,
+      "nll_sum": 13789.314182826358,
+      "nll": 2.652301246937172,
+      "ppl": 14.186648090258748
+    },
+    {
+      "article": 21,
+      "title": "= 2010 Claxton Shield =",
+      "scored_tokens": 1623,
+      "nll_sum": 3467.296870232687,
+      "nll": 2.1363505053805834,
+      "ppl": 8.468475509400546
+    },
+    {
+      "article": 22,
+      "title": "= Independiente ( Ricardo Arjona album ) =",
+      "scored_tokens": 4645,
+      "nll_sum": 11013.636576090967,
+      "nll": 2.3710735362951487,
+      "ppl": 10.708882489464212
+    },
+    {
+      "article": 23,
+      "title": "= 2003 Pacific typhoon season =",
+      "scored_tokens": 13683,
+      "nll_sum": 28623.212972440248,
+      "nll": 2.091881383646879,
+      "ppl": 8.100140309159949
+    },
+    {
+      "article": 24,
+      "title": "= Oxaziridine =",
+      "scored_tokens": 2938,
+      "nll_sum": 6428.793529167535,
+      "nll": 2.1881530051625373,
+      "ppl": 8.918725053573427
+    },
+    {
+      "article": 25,
+      "title": "= Battle of D\u00fcrenstein =",
+      "scored_tokens": 8366,
+      "nll_sum": 21467.094881907153,
+      "nll": 2.5659926944665497,
+      "ppl": 13.01357045911524
+    },
+    {
+      "article": 26,
+      "title": "= Brock Lesnar =",
+      "scored_tokens": 13224,
+      "nll_sum": 28931.725112378557,
+      "nll": 2.1878195033559105,
+      "ppl": 8.915751138585827
+    },
+    {
+      "article": 27,
+      "title": "= Constant k filter =",
+      "scored_tokens": 1490,
+      "nll_sum": 3476.9267368256296,
+      "nll": 2.333507877064181,
+      "ppl": 10.314058598491318
+    },
+    {
+      "article": 28,
+      "title": "= 1 rad / s and a nominal impedance k =",
+      "scored_tokens": 35,
+      "nll_sum": 82.23996690633794,
+      "nll": 2.349713340181084,
+      "ppl": 10.482564363987716
+    },
+    {
+      "article": 29,
+      "title": "= 1 henry and capacitance C =",
+      "scored_tokens": 285,
+      "nll_sum": 661.7864200555996,
+      "nll": 2.322057614230174,
+      "ppl": 10.196633473873383
+    },
+    {
+      "article": 30,
+      "title": "= The Snowmen =",
+      "scored_tokens": 5168,
+      "nll_sum": 13747.403926949271,
+      "nll": 2.6601013790536516,
+      "ppl": 14.297738516406213
+    },
+    {
+      "article": 31,
+      "title": "= No. 20 Squadron RAAF =",
+      "scored_tokens": 1922,
+      "nll_sum": 3993.2576813583782,
+      "nll": 2.0776574824965546,
+      "ppl": 7.985740250434572
+    },
+    {
+      "article": 32,
+      "title": "= Light Tank Mk VII Tetrarch =",
+      "scored_tokens": 7281,
+      "nll_sum": 16476.253915023248,
+      "nll": 2.262910852221295,
+      "ppl": 9.611024761621497
+    },
+    {
+      "article": 33,
+      "title": "= QuackShot =",
+      "scored_tokens": 1942,
+      "nll_sum": 5026.384506754373,
+      "nll": 2.5882515482772264,
+      "ppl": 13.306485504314136
+    },
+    {
+      "article": 34,
+      "title": "= Olmec colossal heads =",
+      "scored_tokens": 10849,
+      "nll_sum": 24267.83839218674,
+      "nll": 2.236873296357889,
+      "ppl": 9.36400699237507
+    },
+    {
+      "article": 35,
+      "title": "= Brad Stevens =",
+      "scored_tokens": 8662,
+      "nll_sum": 19479.256909167656,
+      "nll": 2.2488174681560444,
+      "ppl": 9.476522917728326
+    },
+    {
+      "article": 36,
+      "title": "= Shackleton ( crater ) =",
+      "scored_tokens": 1865,
+      "nll_sum": 4386.988140500929,
+      "nll": 2.3522724613946,
+      "ppl": 10.509424871811985
+    },
+    {
+      "article": 37,
+      "title": "= American Beauty ( 1999 film ) =",
+      "scored_tokens": 16354,
+      "nll_sum": 46275.85342154955,
+      "nll": 2.829635160911676,
+      "ppl": 16.939279585709897
+    },
+    {
+      "article": 38,
+      "title": "= Christopher Gore =",
+      "scored_tokens": 4908,
+      "nll_sum": 11649.995595720797,
+      "nll": 2.373674734254441,
+      "ppl": 10.736774673561207
+    },
+    {
+      "article": 39,
+      "title": "= Nero =",
+      "scored_tokens": 11286,
+      "nll_sum": 26080.26263304291,
+      "nll": 2.3108508446786202,
+      "ppl": 10.083000073278626
+    },
+    {
+      "article": 40,
+      "title": "= Manila =",
+      "scored_tokens": 12947,
+      "nll_sum": 29229.132978418413,
+      "nll": 2.2575989015539055,
+      "ppl": 9.56010682872697
+    },
+    {
+      "article": 41,
+      "title": "= Attalea ( palm ) =",
+      "scored_tokens": 2945,
+      "nll_sum": 6481.2307767924285,
+      "nll": 2.2007574793862235,
+      "ppl": 9.031852350937854
+    },
+    {
+      "article": 42,
+      "title": "= The Heart of Ezra Greer =",
+      "scored_tokens": 1304,
+      "nll_sum": 3712.8071758670267,
+      "nll": 2.847244766769192,
+      "ppl": 17.24021552778725
+    },
+    {
+      "article": 43,
+      "title": "= Free Derry =",
+      "scored_tokens": 6029,
+      "nll_sum": 14925.431279319802,
+      "nll": 2.475606448717831,
+      "ppl": 11.888914944512932
+    },
+    {
+      "article": 44,
+      "title": "= Come What ( ever ) May =",
+      "scored_tokens": 2747,
+      "nll_sum": 6366.001712566789,
+      "nll": 2.3174378276544556,
+      "ppl": 10.14963584652415
+    },
+    {
+      "article": 45,
+      "title": "= Chad at the 2008 Summer Olympics =",
+      "scored_tokens": 1364,
+      "nll_sum": 3035.6145420533358,
+      "nll": 2.2255238578103635,
+      "ppl": 9.258331583071316
+    },
+    {
+      "article": 46,
+      "title": "= View of the World from 9th Avenue =",
+      "scored_tokens": 1524,
+      "nll_sum": 4032.542610475748,
+      "nll": 2.64602533495784,
+      "ppl": 14.097892737271637
+    },
+    {
+      "article": 47,
+      "title": "= Bintulu =",
+      "scored_tokens": 8627,
+      "nll_sum": 18868.908509801768,
+      "nll": 2.187192362327781,
+      "ppl": 8.910161458192388
+    },
+    {
+      "article": 48,
+      "title": "= Zrinski Battalion =",
+      "scored_tokens": 1711,
+      "nll_sum": 3804.296881188169,
+      "nll": 2.2234347639907477,
+      "ppl": 9.239010248848153
+    },
+    {
+      "article": 49,
+      "title": "= Weevils Wobble But They Don 't Go Down =",
+      "scored_tokens": 1764,
+      "nll_sum": 4842.9112816268935,
+      "nll": 2.7454145587454044,
+      "ppl": 15.571067716652971
+    },
+    {
+      "article": 50,
+      "title": "= Temple Beth Israel ( Eugene , Oregon ) =",
+      "scored_tokens": 3425,
+      "nll_sum": 7960.931553338487,
+      "nll": 2.3243595776170767,
+      "ppl": 10.22013278770296
+    },
+    {
+      "article": 51,
+      "title": "= New York State Route 93 =",
+      "scored_tokens": 3407,
+      "nll_sum": 7648.5667222617885,
+      "nll": 2.2449564785036067,
+      "ppl": 9.440004704389276
+    },
+    {
+      "article": 52,
+      "title": "= Operation USA =",
+      "scored_tokens": 1270,
+      "nll_sum": 2956.5892129908825,
+      "nll": 2.3280230023550255,
+      "ppl": 10.257642139375887
+    },
+    {
+      "article": 53,
+      "title": "= Typhoon Krosa ( 2013 ) =",
+      "scored_tokens": 1299,
+      "nll_sum": 2746.282302749036,
+      "nll": 2.1141511183595347,
+      "ppl": 8.28255187484827
+    },
+    {
+      "article": 54,
+      "title": "= Kirby 's Block Ball =",
+      "scored_tokens": 1190,
+      "nll_sum": 3097.4070507645956,
+      "nll": 2.602863067869408,
+      "ppl": 13.502340865664445
+    },
+    {
+      "article": 55,
+      "title": "= Hannah Dodd =",
+      "scored_tokens": 1171,
+      "nll_sum": 2577.5079303256425,
+      "nll": 2.201116934522325,
+      "ppl": 9.035099480217596
+    },
+    {
+      "article": 56,
+      "title": "= Commonwealth War Graves Commission =",
+      "scored_tokens": 8274,
+      "nll_sum": 19652.02159161901,
+      "nll": 2.375153685233141,
+      "ppl": 10.752665585015764
+    },
+    {
+      "article": 57,
+      "title": "= Tatwine =",
+      "scored_tokens": 624,
+      "nll_sum": 1445.258507933031,
+      "nll": 2.3161194037388317,
+      "ppl": 10.136263141273512
+    },
+    {
+      "article": 58,
+      "title": "= German Type UB I submarine =",
+      "scored_tokens": 4260,
+      "nll_sum": 7511.847237589379,
+      "nll": 1.7633444219693377,
+      "ppl": 5.8319091805048595
+    },
+    {
+      "article": 59,
+      "title": "= Military history of Gibraltar during World War II =",
+      "scored_tokens": 6630,
+      "nll_sum": 16932.433297808526,
+      "nll": 2.5539115079650867,
+      "ppl": 12.857296972653971
+    },
+    {
+      "article": 60,
+      "title": "= Nerva =",
+      "scored_tokens": 4913,
+      "nll_sum": 11390.553315092959,
+      "nll": 2.3184517229987702,
+      "ppl": 10.15993173364944
+    },
+    {
+      "article": 61,
+      "title": "= The Hustler ( film ) =",
+      "scored_tokens": 4059,
+      "nll_sum": 10508.390117954921,
+      "nll": 2.588911090897985,
+      "ppl": 13.315264593410214
+    }
+  ],
+  "seconds": 306.17022187900056
+}

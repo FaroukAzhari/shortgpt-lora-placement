@@ -1,0 +1,3 @@
+arm,training_seconds_mean,training_seconds_std,tokens_per_second_mean,tokens_per_second_std,peak_allocated_gib_mean,peak_allocated_gib_std,peak_reserved_gib_mean,peak_reserved_gib_std,adapter_weight_bytes_mean,adapter_weight_bytes_std
+A2_nearby,798.989264198799,37.18709758907354,1314.6325335991187,60.61060823516239,6.194324970245361,0.0,6.466796875,0.0,1642616.0,0.0
+A3_spaced,1125.1095307594012,48.3767561207831,933.3063645195168,38.668644204759374,6.223621845245361,0.0,6.478515625,0.0,1642608.0,0.0

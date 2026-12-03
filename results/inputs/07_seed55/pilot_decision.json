@@ -1,0 +1,32 @@
+{
+  "chosen": {
+    "lr": 0.0003,
+    "step": 256,
+    "mean_dev_nll": 2.8053242219612002
+  },
+  "candidates": [
+    {
+      "lr": 0.0001,
+      "step": 64,
+      "mean_dev_nll": 2.8356277123093605
+    },
+    {
+      "lr": 0.0001,
+      "step": 256,
+      "mean_dev_nll": 2.8124614525586367
+    },
+    {
+      "lr": 0.0003,
+      "step": 64,
+      "mean_dev_nll": 2.8201286159455776
+    },
+    {
+      "lr": 0.0003,
+      "step": 256,
+      "mean_dev_nll": 2.8053242219612002
+    }
+  ],
+  "diagnostic_sha256": "f4f96f20532ec123094d8a6cd5a6f08250e8edd819582e4cfe013c1642317928",
+  "checks_sha256": "98a061dca36e97002652afb9c11573f17d97aaec6ba33f4fba4bdc83b7b026f8",
+  "exception": "Spaced seed 7 at 3e-4 step 64 exceeded FP16 maximum error; both selected checkpoints passed."
+}

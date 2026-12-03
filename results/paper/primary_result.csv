@@ -1,0 +1,2 @@
+mean_D,sd_D,t_ci_low,t_ci_high,df,delta,nearby_vs_spaced_ppl_percent,article_boot_low,article_boot_high,bootstrap_resamples,bootstrap_seed,article_count,classification
+-0.005744246578800549,0.0020254443735415123,-0.008259167937791426,-0.0032293252198096717,4,0.009950330853168092,-0.5727779938988297,-0.0068524151581341106,-0.004644334672278212,2000,2026,62,Equivalent with a small directional effect
